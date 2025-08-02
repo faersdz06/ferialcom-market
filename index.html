@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="title">FerialCom Market - Digital Products Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="icon" href="images/favicon.ico.svg" type="image/svg+xml">
+    <!-- Google Fonts for Arabic support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Segoe+UI:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Open Graph Meta Tags for better sharing -->
+    <meta property="og:title" content="FerialCom Market - Secure Digital Products Marketplace">
+    <meta property="og:description" content="An open platform for buying and selling digital products such as PDF books, AI-generated images, tools, digital projects, and more.">
+    <!-- Load translations -->
+    <script src="translations.js"></script>
+</head>
+<body>
+    <!-- Media Section -->
+    <section class="media-showcase">
+        <div class="container">
+            <div class="featured-image">
+                <img src="images/capri-790722_1280.jpg" alt="FerialCom Market Featured Image" class="responsive-image">
+            </div>
+            <div class="featured-video">
+                <video controls class="responsive-video">
+                    <source src="images/Untitled Video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <h1 class="logo"><span data-i18n="logo">Ferial<span>Com</span> Market</span></h1>
+                <p class="tagline" data-i18n="tagline">A Secure Digital Platform for Selling Digital Products</p>
+            </div>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="#features" data-i18n="features">Features</a></li>
+                    <li><a href="#seller-id" data-i18n="sellerId">Seller ID</a></li>
+                    <li><a href="#protection" data-i18n="protection">Protection</a></li>
+                    <li><a href="#admin" data-i18n="admin">Admin</a></li>
+                </ul>
+                <div class="nav-controls">
+                    <button id="admin-access-btn-nav" class="admin-btn" aria-label="Admin Access">
+                        <i class="fas fa-plus-circle"></i>
+                    </button>
+                    <div class="language-selector">
+                        <select id="language-selector">
+                            <option value="en">English</option>
+                            <option value="ar">العربية</option>
+                        </select>
+                    </div>
+                    <button id="theme-toggle" aria-label="Toggle dark/light mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 data-i18n="heroTitle">Buy & Sell Digital Products Securely</h2>
+                <p data-i18n="heroDescription">An open platform for everyone to buy and sell digital products with no registration required.</p>
+                <div class="cta-buttons">
+                    <a href="#features" class="btn primary" data-i18n="exploreFeatures">Explore Features</a>
+                    <a href="#" class="btn secondary" data-i18n="startSelling">Start Selling</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-image.svg" alt="FerialCom Market Illustration">
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title" data-i18n="coreFeatures">Core Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3 data-i18n="freePosting">Free Product Posting</h3>
+                    <p data-i18n="freePostingDesc">Anyone can publish and sell products without an account</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3 data-i18n="paidPromotion">Paid Promotion</h3>
+                    <p data-i18n="paidPromotionDesc">Get your product promoted weekly on the homepage for just $10</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                    <h3 data-i18n="fileLock">File Lock Until Payment</h3>
+                    <p data-i18n="fileLockDesc">Download link only appears after PayPal payment is confirmed</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-file-upload"></i></div>
+                    <h3 data-i18n="simpleUpload">Simple Upload Form</h3>
+                    <p data-i18n="simpleUploadDesc">Title, description, file link, and PayPal link</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-times"></i></div>
+                    <h3>No Sign-up Needed</h3>
+                    <p>Browse and sell without creating an account</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-money-bill-wave"></i></div>
+                    <h3>Direct Profits</h3>
+                    <p>Buyers send money directly via seller's PayPal link</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-star"></i></div>
+                    <h3>Rating System</h3>
+                    <p>Buyers can rate each product from 1 to 5 stars</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-circle"></i></div>
+                    <h3>Seller Profile</h3>
+                    <p>Description, products, ratings, and unique ID</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-exchange-alt"></i></div>
+                    <h3>Switch Roles</h3>
+                    <p>Easily switch between buyer and seller roles</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-language"></i></div>
+                    <h3>Multilingual</h3>
+                    <p>Supports Arabic and English languages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="product-showcase" class="product-showcase">
+        <div class="container">
+            <h2 class="section-title">Digital Products Marketplace</h2>
+            <div class="product-categories">
+                <div class="category">
+                    <div class="category-icon"><i class="fas fa-book"></i></div>
+                    <h3>PDF Books</h3>
+                </div>
+                <div class="category">
+                    <div class="category-icon"><i class="fas fa-image"></i></div>
+                    <h3>AI-Generated Images</h3>
+                </div>
+                <div class="category">
+                    <div class="category-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Digital Tools</h3>
+                </div>
+                <div class="category">
+                    <div class="category-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>Digital Projects</h3>
+                </div>
+            </div>
+            <div class="product-examples">
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <div class="product-info">
+                        <h3>Digital Marketing Guide</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                        <p class="product-seller">SELLER-1010</p>
+                        <div class="product-price">$19.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <div class="product-info">
+                        <h3>AI Art Collection</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                        <p class="product-seller">SELLER-2345</p>
+                        <div class="product-price">$24.99</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <div class="product-info">
+                        <h3>Web Development Templates</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                        <p class="product-seller">SELLER-3456</p>
+                        <div class="product-price">$39.99</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="seller-id" class="seller-id">
+        <div class="container">
+            <h2 class="section-title" data-i18n="sellerID.title">Seller ID System</h2>
+            <div class="seller-id-content">
+                <div class="seller-id-image">
+                    <img src="images/seller-id.svg" alt="Seller ID System Illustration">
+                </div>
+                <div class="seller-id-info">
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-fingerprint"></i>
+                            <div>
+                                <h3 data-i18n="sellerID.uniqueID.title">Unique ID for Each Seller</h3>
+                                <p data-i18n="sellerID.uniqueID.desc">Automatically generated upon first product upload (e.g., SELLER-1010)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h3 data-i18n="sellerID.visible.title">ID is Always Visible</h3>
+                                <p data-i18n="sellerID.visible.desc">Shown on seller profile and under each product</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-copy"></i>
+                            <div>
+                                <h3 data-i18n="sellerID.copyButton.title">Copy ID Button</h3>
+                                <p data-i18n="sellerID.copyButton.desc">For easy sharing or reporting</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fab fa-paypal"></i>
+                            <div>
+                                <h3 data-i18n="sellerID.paypal.title">PayPal Link Required</h3>
+                                <p data-i18n="sellerID.paypal.desc">Can't publish products without entering PayPal link</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-id-card"></i>
+                            <div>
+                                <h3 data-i18n="sellerID.mandatory.title">ID is Mandatory</h3>
+                                <p data-i18n="sellerID.mandatory.desc">All sellers must have one to publish products</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="protection" class="protection">
+        <div class="container">
+            <h2 class="section-title" data-i18n="protection.title">Protection System</h2>
+            <div class="protection-content">
+                <div class="protection-info">
+                    <div class="protection-header">
+                        <h3 data-i18n="protection.blackSection.title">Black Section</h3>
+                        <p data-i18n="protection.blackSection.desc">Our comprehensive protection system to ensure a safe marketplace</p>
+                    </div>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-search"></i>
+                            <div>
+                                <h3 data-i18n="protection.search.title">Search Sellers by ID</h3>
+                                <p data-i18n="protection.search.desc">To find or verify sellers</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-flag"></i>
+                            <div>
+                                <h3 data-i18n="protection.report.title">Report Button</h3>
+                                <p data-i18n="protection.report.desc">Below each product to alert admin</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-ban"></i>
+                            <div>
+                                <h3 data-i18n="protection.ban.title">Manual Ban Button</h3>
+                                <p data-i18n="protection.ban.desc">Only visible to admins (permanently blocks account)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-list-alt"></i>
+                            <div>
+                                <h3 data-i18n="protection.blacklist.title">BlackList</h3>
+                                <p data-i18n="protection.blacklist.desc">Displays banned IDs and reasons</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="warning-box">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p data-i18n="protection.warning">Any fraud or scam = permanent ban + PayPal account blocked from the site</p>
+                    </div>
+                </div>
+                <div class="protection-image">
+                    <img src="images/protection.svg" alt="Protection System Illustration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="admin" class="admin">
+        <div class="container">
+            <h2 class="section-title" data-i18n="admin.title">Admin Access</h2>
+            <div class="admin-content">
+                <div class="admin-image">
+                    <img src="images/admin-panel.svg" alt="Admin Panel Illustration">
+                </div>
+                <div class="admin-info">
+                    <h3 data-i18n="admin.accessViaButton">Admin Access via + Button</h3>
+                    <ul class="feature-list">
+                        <li>
+                            <i class="fas fa-plus-circle"></i>
+                            <div>
+                                <h3 data-i18n="admin.plusButton.title">The "+" Button</h3>
+                                <p data-i18n="admin.plusButton.desc">Visible to everyone on the homepage</p>
+                                <button id="admin-access-btn" class="btn secondary"><i class="fas fa-plus-circle"></i> <span data-i18n="admin.tryAccess">Try Admin Access</span></button>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3 data-i18n="admin.emailAuth.title">Email Authentication</h3>
+                                <p data-i18n="admin.emailAuth.desc">Clicking it opens an email input for admin login</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h3 data-i18n="admin.officialAccess.title">Official Admin Access</h3>
+                                <p data-i18n="admin.officialAccess.desc">Only official admin emails can access the control panel</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-times-circle"></i>
+                            <div>
+                                <h3 data-i18n="admin.restrictedAccess.title">Restricted Access</h3>
+                                <p data-i18n="admin.restrictedAccess.desc">Others see a message that the section is for admins only</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="admin-emails">
+                        <h3 data-i18n="admin.privacyPolicy.title">🔒 Admin Email Privacy Policy</h3>
+                        <div class="privacy-policy">
+                            <p data-i18n="admin.privacyPolicy.p1">To ensure the safety and privacy of our administrative team, official admin emails are NOT publicly visible on the website.</p>
+                            <p data-i18n="admin.privacyPolicy.p2">These emails are securely stored and only accessible internally by the platform's system for authentication and management purposes.</p>
+                            <p data-i18n="admin.privacyPolicy.p3">All communication with the FerialCom Market team should go through the official Telegram and Instagram channels listed on the site.</p>
+                            <h4 data-i18n="admin.privacyPolicy.measures">This measure is taken to:</h4>
+                            <ul>
+                                <li><i class="fas fa-shield-alt"></i> <span data-i18n="admin.privacyPolicy.measure1">Prevent email scraping and spam attacks</span></li>
+                                <li><i class="fas fa-user-shield"></i> <span data-i18n="admin.privacyPolicy.measure2">Protect admin identities from impersonation or abuse</span></li>
+                                <li><i class="fas fa-comments"></i> <span data-i18n="admin.privacyPolicy.measure3">Ensure secure and traceable communication via verified channels</span></li>
+                            </ul>
+                            <div class="warning-box">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <p data-i18n="admin.privacyPolicy.warning">Attempts to bypass this system or impersonate admins may lead to a permanent ban.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.title">Official Admin Contact</h2>
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <i class="fab fa-telegram"></i>
+                    <h3 data-i18n="contact.telegram">Telegram</h3>
+                    <p>@Ferialcomyy</p>
+                </div>
+                <div class="contact-method">
+                    <i class="fab fa-instagram"></i>
+                    <h3 data-i18n="contact.instagram">Instagram</h3>
+                    <p>@dsx213l</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="logo">Ferial<span>Com</span> Market</h2>
+                    <p data-i18n="footer.tagline">A Secure Digital Platform for Selling Digital Products</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3 data-i18n="footer.platform">Platform</h3>
+                        <ul>
+                            <li><a href="#features" data-i18n="nav.features">Features</a></li>
+                            <li><a href="#seller-id" data-i18n="nav.sellerId">Seller ID</a></li>
+                            <li><a href="#protection" data-i18n="nav.protection">Protection</a></li>
+                            <li><a href="#admin" data-i18n="nav.admin">Admin</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 data-i18n="footer.contact">Contact</h3>
+                        <ul>
+                            <li><a href="https://t.me/Ferialcomyy" target="_blank" data-i18n="footer.telegram">Telegram: @Ferialcomyy</a></li>
+                            <li><a href="https://instagram.com/dsx213l" target="_blank" data-i18n="footer.instagram">Instagram: @dsx213l</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; <span id="current-year"></span> FerialCom Market. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="admin-modal" class="modal">
+        <div class="modal-content">
+            <span id="close-modal" class="close-modal">&times;</span>
+            <h2 data-i18n="adminModalTitle">Admin Authentication</h2>
+            <div class="modal-body">
+                <p data-i18n="adminRestriction">This section is restricted to official FerialCom Market administrators only.</p>
+                <form id="admin-form">
+                    <div class="form-group">
+                        <label for="admin-email" data-i18n="adminEmail">Admin Email:</label>
+                        <input type="email" id="admin-email" data-i18n-placeholder="emailPlaceholder" placeholder="Enter your admin email" required>
+                    </div>
+                    <button type="submit" class="btn primary" data-i18n="verifyAccess">Verify Access</button>
+                </form>
+                <div id="admin-message"></div>
+                <div class="privacy-notice">
+                    <p><i class="fas fa-shield-alt"></i> <span data-i18n="emailPrivacy">Your email is securely processed and never stored in browser.</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

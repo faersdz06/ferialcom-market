@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#3498db" />
+  
+  <!-- Letter F for Ferial -->
+  <text x="32" y="42" font-family="Arial" font-size="40" font-weight="bold" text-anchor="middle" fill="white">F</text>
+  
+  <!-- Security Shield -->
+  <g transform="translate(32, 32) scale(0.4)">
+    <path d="M 0,-50 L -30,-35 L -30,10 C -30,30 0,50 0,50 C 0,50 30,30 30,10 L 30,-35 Z" 
+          fill="none" stroke="white" stroke-width="5" />
+    
+    <!-- Lock Icon -->
+    <g transform="translate(0, -10)">
+      <!-- Lock Body -->
+      <rect x="-10" y="0" width="20" height="20" rx="3" fill="white" />
+      
+      <!-- Lock Shackle -->
+      <path d="M -5,-5 L -5,5 L 5,5 L 5,-5 C 5,-10 -5,-10 -5,-5 Z" 
+            fill="none" stroke="white" stroke-width="3" stroke-linecap="round" />
+    </g>
+  </g>
+  
+  <!-- Circular Border -->
+  <circle cx="32" cy="32" r="30" fill="none" stroke="white" stroke-width="2" stroke-opacity="0.3" />
+</svg>
